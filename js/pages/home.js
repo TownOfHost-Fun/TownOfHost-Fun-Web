@@ -8,6 +8,7 @@ if (location.search.length > 1) {
 
 const releasesList = document.getElementById("releases-list");
 const countdownEl = document.getElementById("release-countdown");
+const releaseNote = document.getElementById("release-note");
 
 function updateReleaseCountdown(now = new Date()) {
   if (!countdownEl) return;
@@ -16,12 +17,12 @@ function updateReleaseCountdown(now = new Date()) {
   const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
   const days = Math.ceil((releaseDate - today) / 86400000);
   if (days < 0) {
-    countdownEl.remove();
+    releaseNote?.remove();
     return;
   }
 
-  countdownEl.textContent = String(days);
-  countdownEl.setAttribute("aria-label", String(days));
+  countdownEl.textContent = `${days}日`;
+  countdownEl.setAttribute("aria-label", `${days}日`);
 }
 
 updateReleaseCountdown();
