@@ -218,7 +218,7 @@ main {
 }
 .home-card {
   display: grid;
-  grid-template-columns: minmax(120px, .72fr) minmax(0, 1.28fr);
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
   align-items: baseline;
   gap: 6px 18px;
   min-height: 0;
@@ -250,9 +250,10 @@ main {
 .home-card-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 21px;
+  font-size: 19px;
   font-weight: 600;
   line-height: 1.4;
+  word-break: keep-all;
 }
 .home-card:first-child .home-card-title { font-size: 30px; }
 .home-card-body { color: var(--text-dim); font-size: 13px; line-height: 1.8; }
@@ -322,7 +323,8 @@ footer { font-family: inherit; letter-spacing: 0; }
 
 @media (max-width: 860px) {
   .home-hero { grid-template-columns: minmax(0, 1fr) 190px; gap: 24px; }
-  .home-grid { grid-template-columns: minmax(200px, .8fr) minmax(0, 1.2fr); gap: 0 24px; }
+  .home-grid { grid-template-columns: 1fr; gap: 0; }
+  .home-card:first-child { grid-row: auto; }
 }
 
 @media (max-width: 640px) {
