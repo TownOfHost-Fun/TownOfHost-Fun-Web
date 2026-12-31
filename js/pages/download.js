@@ -37,7 +37,7 @@ function renderLatest(release) {
       </div>
       <div class="dl-action">${button}</div>
     </div>
-    ${release.body ? `<pre class="dl-notes">${escapeHtml(release.body.trim())}</pre>` : ""}
+    ${release.body ? `<div class="dl-notes doc-body">${DOMPurify.sanitize(marked.parse(release.body.trim(), { gfm: true, breaks: false }))}</div>` : ""}
     <p class="doc-note">
       <a href="${escapeAttr(release.html_url)}" target="_blank" rel="noopener">GitHubのリリースページ</a>
       ・

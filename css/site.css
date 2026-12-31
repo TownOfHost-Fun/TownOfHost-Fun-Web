@@ -267,7 +267,18 @@ main {
   transition: background .15s, border-color .15s;
 }
 .release-card:hover { border-color: var(--accent); background: #f7f3ed; box-shadow: none; }
-.dl-notes { border-radius: 3px; background: #eeebe4; }
+.dl-notes {
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background: #eeebe4;
+}
+.dl-notes > :first-child { margin-top: 0; }
+.dl-notes > :last-child { margin-bottom: 0; }
+.dl-notes table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.dl-notes th,
+.dl-notes td { padding: 7px 10px; border: 1px solid var(--border); text-align: left; }
+.dl-notes th { background: #e9e5dc; }
+.dl-notes pre { max-width: 100%; overflow-x: auto; }
 
 #report-form label > span:first-child,
 #report-form .field > span:first-child { color: var(--text); font-weight: 600; }

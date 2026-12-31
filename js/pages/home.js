@@ -16,7 +16,7 @@ function updateReleaseCountdown(now = new Date()) {
   const releaseDate = Date.UTC(2027, 0, 1);
   const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
   const days = Math.ceil((releaseDate - today) / 86400000);
-  if (days < 0) {
+  if (days <= 0) {
     releaseNote?.remove();
     return;
   }

@@ -71,7 +71,6 @@ window.I18N = {
     "support.rateNote": "30分間につき2件まで送信できます。",
 
     "dl.title": "ダウンロード",
-    "dl.sub": "最新版の入手と、導入のしかた",
     "dl.how": "導入のしかた",
     "dl.s1": "Among Us を用意する",
     "dl.s1.body": "対応しているバージョンは、上のリリースの説明に書かれています。違うバージョンだと起動しません。",
@@ -176,7 +175,6 @@ window.I18N = {
     "support.rateNote": "You can send up to 2 messages every 30 minutes.",
 
     "dl.title": "Download",
-    "dl.sub": "Get the latest version and install it",
     "dl.how": "How to install",
     "dl.s1": "Get the right Among Us version",
     "dl.s1.body": "The supported version is listed in the release notes above. Other versions will not launch.",
